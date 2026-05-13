@@ -1,0 +1,89 @@
+[   0.0340]Try awake Schedule Elevator 1 is waiting false
+[   0.0340]Try awake Schedule Elevator 2 is waiting false
+[   0.0340]Try awake Schedule Elevator 3 is waiting false
+[   0.0350]Try awake Schedule Elevator 5 is waiting false
+[   0.0350]Try awake Schedule Elevator 6 is waiting false
+[   0.0360]Try awake Schedule Elevator 4 is waiting false
+[   3.6740]SCHE-ACCEPT-1-0.4-F5
+[   3.6750]wait for request false
+[   3.6760]SCHE-ACCEPT-2-0.4-F4
+[   3.6770]SCHE-ACCEPT-3-0.4-F3
+[   3.6770]SCHE-ACCEPT-4-0.4-B1
+[   3.6780]SCHE-ACCEPT-6-0.4-B2
+[   3.6790]ready to break false
+[   3.6850]SCHE-BEGIN-6
+[   3.7490]SCHE-ACCEPT-5-0.5-F5
+[   3.7490]RECEIVE-665-1
+[   3.7490]SCHE-BEGIN-5
+[   3.7500]SCHE-BEGIN-2
+[   3.7510]SCHE-BEGIN-3
+[   3.7510]SCHE-BEGIN-4
+[   4.0860]ARRIVE-B1-6
+[   4.1870]ARRIVE-F2-1
+[   4.1870]SCHE-BEGIN-1
+[   4.1880]ARRIVE-B1-4
+[   4.1880]ARRIVE-F2-3
+[   4.1880]ARRIVE-F2-2
+[   4.1880]OPEN-B1-4
+[   4.2590]ARRIVE-F2-5
+[   4.4920]ARRIVE-B2-6
+[   4.4920]OPEN-B2-6
+[   4.6010]ARRIVE-F3-2
+[   4.6020]ARRIVE-F3-1
+[   4.6030]ARRIVE-F3-3
+[   4.6030]OPEN-F3-3
+[   4.7700]ARRIVE-F3-5
+[   5.0050]ARRIVE-F4-1
+[   5.0080]ARRIVE-F4-2
+[   5.0080]OPEN-F4-2
+[   5.1920]CLOSE-B1-4
+[   5.1930]SCHE-END-4
+[   5.1930]Try awake Schedule Elevator 4 is waiting false
+[   5.2840]ARRIVE-F4-5
+[   5.4100]ARRIVE-F5-1
+[   5.4100]OPEN-F5-1
+[   5.4240]RECEIVE-665-4
+[   5.5050]CLOSE-B2-6
+[   5.5050]SCHE-END-6
+[   5.5050]Try awake Schedule Elevator 6 is waiting false
+[   5.6410]CLOSE-F3-3
+[   5.6410]SCHE-END-3
+[   5.6420]Try awake Schedule Elevator 3 is waiting false
+[   5.7850]ARRIVE-F5-5
+[   5.7850]OPEN-F5-5
+[   5.8320]ARRIVE-F1-4
+[   6.0780]CLOSE-F4-2
+[   6.0780]SCHE-END-2
+[   6.0790]Try awake Schedule Elevator 2 is waiting false
+[   6.2350]ARRIVE-F2-4
+[   6.4230]CLOSE-F5-1
+[   6.4240]SCHE-END-1
+[   6.4240]Try awake Schedule Elevator 1 is waiting false
+[   6.6410]ARRIVE-F3-4
+[   6.7990]CLOSE-F5-5
+[   6.7990]SCHE-END-5
+[   6.7990]Try awake Schedule Elevator 5 is waiting false
+[   7.0500]ARRIVE-F4-4
+[   7.4600]ARRIVE-F5-4
+[   7.4610]OPEN-F5-4
+[   7.4610]IN-665-F5-4
+[   7.8680]CLOSE-F5-4
+[   8.2780]ARRIVE-F4-4
+[   8.6830]ARRIVE-F3-4
+[   9.0870]ARRIVE-F2-4
+[   9.5030]ARRIVE-F1-4
+[   9.9130]ARRIVE-B1-4
+[  10.3190]ARRIVE-B2-4
+[  10.7300]ARRIVE-B3-4
+[  11.1450]ARRIVE-B4-4
+[  11.1450]OPEN-B4-4
+[  11.1450]OUT-S-665-B4-4
+[  11.5510]CLOSE-B4-4
+[  11.5510]Try awake Schedule Elevator 4 is waiting false
+[  11.5520]schedule over
+[  11.5520]Elevator 5 over
+[  11.5520]Elevator 6 over
+[  11.5530]Elevator 3 over
+[  11.5530]Elevator 4 over
+[  11.5530]Elevator 1 over
+[  11.5530]Elevator 2 over
